@@ -1,0 +1,1 @@
+﻿Nodo-Alpha: status=200, latency=38ms, memory_used_mb=720, tokens_in=150, tokens_out=420. Nodo-Beta: status=200, latency=44ms, memory_used_mb=680, tokens_in=130, tokens_out=390. Nodo-Gamma: status=500, error='API Rate Limit Exceeded', latency=2100ms, memory_used_mb=512, tokens_in=50, tokens_out=0.
